@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300">
+<rect width="980" height="300" fill="#07111f"/>
+<g font-family="system-ui,sans-serif" fill="#eaf2fb">
+<text x="30" y="42" font-size="24" font-weight="700">Self-Healing Network Copilot</text>
+<text x="30" y="68" font-size="14" fill="#9db8d2">Proof before fix · engineer approval · verify · rollback · simulated lab only</text>
+<g font-size="15">
+<rect x="30" y="110" width="200" height="110" rx="14" fill="#0d1d33" stroke="#1e3a5c"/>
+<text x="50" y="145" font-weight="700">Visitor</text><text x="50" y="170" fill="#9db8d2">Own AI account</text><text x="50" y="192" fill="#9db8d2">via AI Connect</text>
+<rect x="290" y="110" width="200" height="110" rx="14" fill="#0d1d33" stroke="#38bdf8"/>
+<text x="310" y="145" font-weight="700">Approval card</text><text x="310" y="170" fill="#9db8d2">apply_fix asks first</text><text x="310" y="192" fill="#9db8d2">read-only tools run free</text>
+<rect x="550" y="110" width="200" height="110" rx="14" fill="#0d1d33" stroke="#1e3a5c"/>
+<text x="570" y="145" font-weight="700">MCP server</text><text x="570" y="170" fill="#9db8d2">/api/mcp</text><text x="570" y="192" fill="#9db8d2">10 tools, zod-validated</text>
+<rect x="790" y="110" width="160" height="110" rx="14" fill="#0d1d33" stroke="#34d399"/>
+<text x="810" y="145" font-weight="700">Lab engine</text><text x="810" y="170" fill="#9db8d2">15 faults</text><text x="810" y="192" fill="#9db8d2">proof + audit</text>
+</g>
+<g stroke="#38bdf8" stroke-width="2"><path d="M230 165 H290"/><path d="M490 165 H550"/><path d="M750 165 H790"/></g>
+</g></svg>
